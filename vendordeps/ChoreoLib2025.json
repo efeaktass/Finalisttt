@@ -1,0 +1,20 @@
+{
+  "fileName": "ChoreoLib.json",
+  "name": "ChoreoLib",
+  "version": "2025.0.3",
+  "uuid": "7a35c34e-0302-463d-8f19-b75d742616f0",
+  "frcYear": "2026",
+  "mavenUrls": [
+    "https://maven.sleipnirgroup.org/repository/maven-releases"
+  ],
+  "genericDependencies": [
+    {
+      "groupId": "org.sleipnirgroup.choreolib",
+      "artifactId": "ChoreoLib-java",
+      "version": "2025.0.3",
+      "isWpilibDependency": false
+    }
+  ],
+  "cppDependencies": [],
+  "jniDependencies": []
+}
